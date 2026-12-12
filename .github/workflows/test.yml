@@ -1,0 +1,13 @@
+
+name: GTA6 Automation Test
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test message
+        run: echo "GTA6 otomasyon sistemi calisiyor!"
